@@ -1,0 +1,14 @@
+DISASTER DASHBOARD DATA PREPARATION
+========================================================================
+Generated (UTC): 2026-08-07T19:07:57.269760+00:00
+Finance source rows: 130,605
+Dashboard quarter rows: 128,382
+Unique activities: 16,150
+Narrative-linked finance rows: 95,530 (74.41%)
+Enhanced county row coverage: 65.68%
+Matched city/place row coverage: 37.39%
+Urban-area row coverage: 29.69%
+
+State geography is assigned directly from Grantee State. County/county-equivalent matches combine high-confidence direct county text with the primary county listed for a conservatively matched city/place. City/place geography uses point locations from the supplied U.S. cities database and is not a municipal-boundary layer. A city-derived county is an approximation for places that span more than one county. The 2010 Census urban-area layer is retained as a secondary analytical geography and is linked by matched city point-in-polygon where possible.
+
+Narratives are linked to finance records by exact Grant + Activity Number + QPR quarter. Narrative-only filtering requires a nonempty narrative text.

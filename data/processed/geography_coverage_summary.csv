@@ -1,0 +1,5 @@
+geography_level,matched_finance_rows,total_finance_rows,finance_row_coverage_pct,matched_activities,total_activities,activity_coverage_pct
+State (direct),128382,128382,100.0,16150,16150,100.0
+County / county-equivalent (enhanced),84324,128382,65.68,10485,16150,64.92
+City / populated place (matched point),48006,128382,37.39,6375,16150,39.47
+2010 Census urban area (secondary),38121,128382,29.69,5062,16150,31.34

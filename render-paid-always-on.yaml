@@ -1,0 +1,18 @@
+# Optional Blueprint variant. Rename this file to render.yaml before deployment
+# to request a paid Starter instance that does not use the free-service idle spin-down behavior.
+services:
+  - type: web
+    name: disaster-dashboard-hierarchical
+    runtime: docker
+    plan: starter
+    region: virginia
+    autoDeployTrigger: commit
+    healthCheckPath: /
+    maxShutdownDelaySeconds: 30
+    envVars:
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: MAX_THREADS
+        value: "20"

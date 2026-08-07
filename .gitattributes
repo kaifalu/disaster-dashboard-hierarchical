@@ -1,0 +1,11 @@
+*.sqlite binary
+*.gz binary
+*.zip binary
+*.png binary
+*.docx binary
+*.geojson text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf

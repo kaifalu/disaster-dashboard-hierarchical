@@ -1,0 +1,57 @@
+field,description
+Grant,Source field or derived dashboard field.
+Appropriation,Source field or derived dashboard field.
+Year,Year parsed from the appropriation code; MIT is represented as 2015-2018.
+Disaster Abbr,Source field or derived dashboard field.
+Disaster Type,Source field or derived dashboard field.
+Grantee,Source field or derived dashboard field.
+Grantee State,Source field or derived dashboard field.
+state_fips,Direct state/territory FIPS code derived from Grantee State.
+state_abbr,Source field or derived dashboard field.
+state_name,Source field or derived dashboard field.
+Project Number,Source field or derived dashboard field.
+Project Title,Source field or derived dashboard field.
+Activity Number,Source field or derived dashboard field.
+Activity Title,Source field or derived dashboard field.
+Activity Type,Source field or derived dashboard field.
+Activity Responsible Org,Source field or derived dashboard field.
+QPR Actual Begin Date,Source field or derived dashboard field.
+QPR Actual Quarter,Source field or derived dashboard field.
+quarter_order,Numeric chronological ordering key for QPR Actual Quarter.
+QPR Funds Obligated $,Source field or derived dashboard field.
+QPR Fund Expended $,Source field or derived dashboard field.
+QPR Grant Disbursed $,Source field or derived dashboard field.
+QPR Activity Program Income Disbursed $,Source field or derived dashboard field.
+QPR Activity Program Income Received $,Source field or derived dashboard field.
+has_narrative,True when a nonempty narrative is linked by exact Grant + Activity Number + quarter.
+narrative_id,Identifier linking to runtime_narratives.sqlite and narratives_processed.csv.gz.
+narrative_count,Source field or derived dashboard field.
+county_geoid,Matched Census county/county-equivalent GEOID; may be direct text or city-derived primary county.
+county_name,Source field or derived dashboard field.
+county_display_name,Source field or derived dashboard field.
+county_match_source,Source field or derived dashboard field.
+county_match_method,Source field or derived dashboard field.
+county_match_confidence,High for direct county text and medium for city-derived primary county.
+county_match_score,Source field or derived dashboard field.
+county_match_basis,direct-text or city-primary-county.
+city_id,Identifier from the supplied U.S. city/place database.
+city_name,Source field or derived dashboard field.
+city_display_name,"Matched city/place, state, and primary county label."
+city_lat,Latitude of the matched city/place point.
+city_lng,Longitude of the matched city/place point.
+city_population,Source field or derived dashboard field.
+city_incorporated,Source field or derived dashboard field.
+city_county_geoid,Source field or derived dashboard field.
+city_county_name,Source field or derived dashboard field.
+city_match_source,Source field or derived dashboard field.
+city_match_method,Source field or derived dashboard field.
+city_match_confidence,"High or medium confidence based on source structure, ambiguity, and evidence strength."
+city_match_score,Internal evidence score used to rank candidate place matches.
+city_match_alias,Source field or derived dashboard field.
+city_match_evidence_sources,Source field or derived dashboard field.
+city_match_ambiguous,True when a near-tied candidate or duplicate same-state place name remains.
+ua_geoid,Matched 2010 Census urban-area GEOID; blank when no conservative match exists.
+ua_name,Source field or derived dashboard field.
+ua_match_source,Source field or derived dashboard field.
+ua_match_method,Source field or derived dashboard field.
+ua_match_confidence,Source field or derived dashboard field.

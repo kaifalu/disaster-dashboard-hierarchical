@@ -1,0 +1,16 @@
+geography,match_method,matched_activities,matched_finance_rows
+County,city-derived-primary-county,5861,44367
+County,explicit-name-and-type,4398,38747
+County,type-of-name,226,1210
+City / place,exact-locality,1955,20874
+City / place,explicit-locality-phrase,2902,16854
+City / place,local-authority-name,169,1615
+City / place,local-grantee-compound,82,458
+City / place,local-grantee-exact,1045,6767
+City / place,locality-type-suffix,104,803
+City / place,organization-location,32,193
+City / place,title-segment,86,442
+Urban area,city-point-in-urban-area,4485,31749
+Urban area,exact-locality-text,152,2629
+Urban area,explicit-locality-text,396,3419
+Urban area,local-authority-text,29,324

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: disaster-dashboard-hierarchical
+    runtime: docker
+    plan: free
+    region: virginia
+    autoDeployTrigger: commit
+    healthCheckPath: /
+    maxShutdownDelaySeconds: 30
+    envVars:
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: MAX_THREADS
+        value: "20"

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+exports/*
+!exports/.gitkeep
+data/raw/*
+!data/raw/README.md
+.DS_Store
+Thumbs.db
